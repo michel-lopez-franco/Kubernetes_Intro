@@ -1,0 +1,16 @@
+# 13-job.yaml
+# Un Job crea uno o más Pods y asegura que un número específico de ellos terminen exitosamente.
+# Útil para tareas batch, migraciones de BD, etc.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: mi-job-batch
+spec:
+  template:
+    spec:
+      containers:
+      - name: calculo-pi
+        image: perl:5.34.0
+        command: ["perl",  "-Mbignum=bpi", "-wle", "print bpi(2000)"]
+      restartPolicy: Never
+  backoffLimit: 4

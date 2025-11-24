@@ -1,0 +1,16 @@
+# 06-service-clusterip.yaml
+# ClusterIP es el tipo de servicio por defecto.
+# Expone el servicio en una IP interna del clúster.
+# Solo es accesible desde dentro del clúster.
+apiVersion: v1
+kind: Service
+metadata:
+  name: mi-servicio-interno
+spec:
+  type: ClusterIP
+  selector:
+    app: web-app # Debe coincidir con las labels de tus pods
+  ports:
+    - protocol: TCP
+      port: 80        # Puerto del Servicio
+      targetPort: 80  # Puerto del contenedor

@@ -1,0 +1,11 @@
+# 09-configmap.yaml
+# ConfigMap se usa para guardar datos de configuración no confidenciales.
+# Pares clave-valor.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mi-configuracion
+data:
+  color_fondo: "azul"
+  mensaje_bienvenida: "Hola desde Kubernetes"
+  max_conexiones: "100"

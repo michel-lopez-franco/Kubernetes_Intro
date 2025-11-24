@@ -1,0 +1,13 @@
+# 15-persistent-volume-claim.yaml
+# PVC (PersistentVolumeClaim) es una solicitud de almacenamiento por parte de un usuario.
+# Kubernetes buscará un PV (PersistentVolume) que satisfaga la petición o aprovisionará uno dinámicamente.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mi-pvc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi

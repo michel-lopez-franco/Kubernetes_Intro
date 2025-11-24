@@ -1,0 +1,20 @@
+# 17-daemonset.yaml
+# Un DaemonSet asegura que una copia del Pod corra en TODOS (o algunos) Nodos del clúster.
+# Útil para agentes de monitoreo, logs, etc.
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: mi-daemonset
+spec:
+  selector:
+    matchLabels:
+      name: agente-monitoreo
+  template:
+    metadata:
+      labels:
+        name: agente-monitoreo
+    spec:
+      containers:
+      - name: agente
+        image: busybox
+        command: ["/bin/sh", "-c", "while true; do echo Monitoreando nodo...; sleep 60; done"]

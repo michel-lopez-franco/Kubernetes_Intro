@@ -1,0 +1,15 @@
+# 01-pod-simple.yaml
+# Este es el recurso más básico de Kubernetes: un Pod.
+# Un Pod encapsula uno o más contenedores.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: mi-primer-pod
+  labels:
+    app: nginx-demo
+spec:
+  containers:
+  - name: nginx
+    image: nginx:alpine
+    ports:
+    - containerPort: 80

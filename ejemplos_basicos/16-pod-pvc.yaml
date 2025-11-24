@@ -1,0 +1,19 @@
+# 16-pod-pvc.yaml
+# Pod que monta el volumen solicitado por el PVC.
+# Los datos escritos en /data persistirán aunque el Pod muera.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-con-persistencia
+spec:
+  containers:
+    - name: escritor
+      image: busybox
+      command: ["/bin/sh", "-c", "while true; do date >> /data/fecha.txt; sleep 10; done"]
+      volumeMounts:
+      - mountPath: "/data"
+        name: mi-volumen
+  volumes:
+    - name: mi-volumen
+      persistentVolumeClaim:
+        claimName: mi-pvc

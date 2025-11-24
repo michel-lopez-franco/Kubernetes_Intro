@@ -1,0 +1,24 @@
+# 18-statefulset.yaml
+# StatefulSet es para aplicaciones con estado (bases de datos, etc.).
+# Mantiene identidad de red estable (web-0, web-1) y orden de despliegue.
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: web
+spec:
+  serviceName: "nginx"
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:alpine
+        ports:
+        - containerPort: 80
+          name: web

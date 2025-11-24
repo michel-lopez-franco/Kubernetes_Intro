@@ -1,0 +1,16 @@
+# 07-service-nodeport.yaml
+# NodePort expone el servicio en el mismo puerto de cada Nodo del clúster.
+# Permite acceso externo usando <IP-del-Nodo>:<NodePort>.
+apiVersion: v1
+kind: Service
+metadata:
+  name: mi-servicio-nodeport
+spec:
+  type: NodePort
+  selector:
+    app: web-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+      nodePort: 30007 # Rango usualmente 30000-32767

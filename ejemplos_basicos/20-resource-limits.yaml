@@ -1,0 +1,19 @@
+# 20-resource-limits.yaml
+# Es buena práctica definir límites de recursos (CPU/Memoria) para los contenedores.
+# requests: lo que Kubernetes reserva para el contenedor.
+# limits: el tope máximo que el contenedor puede usar.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-con-limites
+spec:
+  containers:
+  - name: app-pesada
+    image: nginx:alpine
+    resources:
+      requests:
+        memory: "64Mi"
+        cpu: "250m" # 0.25 CPU
+      limits:
+        memory: "128Mi"
+        cpu: "500m" # 0.5 CPU

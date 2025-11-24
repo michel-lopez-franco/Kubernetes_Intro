@@ -1,0 +1,15 @@
+# 08-service-loadbalancer.yaml
+# LoadBalancer expone el servicio al exterior usando un balanceador de carga de nube.
+# En entornos locales (Minikube/Kind) puede requerir configuración extra (ej. MetalLB).
+apiVersion: v1
+kind: Service
+metadata:
+  name: mi-servicio-lb
+spec:
+  type: LoadBalancer
+  selector:
+    app: web-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80

@@ -1,0 +1,20 @@
+# 04-deployment-replicas.yaml
+# Deployment con múltiples réplicas para alta disponibilidad.
+# Aquí pedimos 3 copias del pod.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: deployment-escalado
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: web-escalable
+  template:
+    metadata:
+      labels:
+        app: web-escalable
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:alpine

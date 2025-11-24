@@ -1,0 +1,7 @@
+# 05-namespace.yaml
+# Los Namespaces permiten aislar recursos dentro del mismo clúster.
+# Es como tener clústeres virtuales.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mi-espacio-de-trabajo

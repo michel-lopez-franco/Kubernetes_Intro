@@ -1,0 +1,20 @@
+# 03-deployment-simple.yaml
+# Un Deployment gestiona Pods. Asegura que el estado deseado se mantenga.
+# Si el Pod muere, el Deployment crea uno nuevo automáticamente.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mi-primer-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: web-app
+  template:
+    metadata:
+      labels:
+        app: web-app
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:alpine

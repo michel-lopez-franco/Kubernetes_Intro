@@ -1,0 +1,14 @@
+# 10-pod-configmap-env.yaml
+# Ejemplo de cómo inyectar un ConfigMap como variables de entorno en un Pod.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-con-config
+spec:
+  containers:
+  - name: app-demo
+    image: busybox
+    command: ["/bin/sh", "-c", "env"] # Imprime las variables de entorno y termina
+    envFrom:
+    - configMapRef:
+        name: mi-configuracion

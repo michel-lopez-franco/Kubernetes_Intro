@@ -1,0 +1,19 @@
+# 19-ingress.yaml
+# Ingress gestiona el acceso externo a los servicios en el clúster, típicamente HTTP/HTTPS.
+# Requiere un Ingress Controller instalado (ej. Nginx Ingress Controller).
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: mi-ingress
+spec:
+  rules:
+  - host: mi-app.local
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: mi-servicio-interno
+            port:
+              number: 80

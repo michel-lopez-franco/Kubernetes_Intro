@@ -1,0 +1,21 @@
+# 14-cronjob.yaml
+# Un CronJob crea Jobs en un horario repetitivo (formato cron).
+# Ej: "*/1 * * * *" se ejecuta cada minuto.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: mi-cronjob
+spec:
+  schedule: "*/1 * * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+          - name: saludo
+            image: busybox
+            command:
+            - /bin/sh
+            - -c
+            - date; echo Hola desde el CronJob
+          restartPolicy: OnFailure

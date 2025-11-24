@@ -1,0 +1,17 @@
+# 02-pod-multi-container.yaml
+# Un Pod puede tener múltiples contenedores que comparten red y almacenamiento.
+# Útil para sidecars (ej. logs, proxies).
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-multi-contenedor
+spec:
+  containers:
+  - name: servidor-web
+    image: nginx:alpine
+    ports:
+    - containerPort: 80
+  - name: sidecar-shell
+    image: busybox
+    # Este comando mantiene vivo el contenedor para que no termine inmediatamente
+    command: ["/bin/sh", "-c", "while true; do echo Hola desde el sidecar; sleep 30; done"]
