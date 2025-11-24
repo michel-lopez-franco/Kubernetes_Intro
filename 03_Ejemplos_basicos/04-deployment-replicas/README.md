@@ -8,20 +8,20 @@ Este ejemplo crea un Deployment con 3 réplicas para alta disponibilidad.
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 04-deployment-replicas
-   ```
+```bash
+cd 04-deployment-replicas
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 04-deployment-replicas.yaml
-   ```
+```bash
+kubectl apply -f 04-deployment-replicas.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get deployments
+```bash
+kubectl get deployments
 kubectl get pods
-   ```
+```
 
 ## Limpieza
 

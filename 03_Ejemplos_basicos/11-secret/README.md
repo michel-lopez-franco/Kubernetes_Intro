@@ -8,19 +8,25 @@ Este ejemplo crea un Secret para almacenar datos sensibles codificados en base64
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 11-secret
-   ```
+```bash
+cd 11-secret
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 11-secret.yaml
-   ```
+```bash
+kubectl apply -f 11-secret.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get secrets
-   ```
+```bash
+kubectl get secrets
+```
+
+4. Verifica el resultado:
+```bash
+kubectl describe secret mis-secretos
+```
+
 
 ## Limpieza
 

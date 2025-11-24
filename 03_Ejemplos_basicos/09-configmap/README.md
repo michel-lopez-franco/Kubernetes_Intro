@@ -8,19 +8,24 @@ Este ejemplo crea un ConfigMap para almacenar configuración no confidencial.
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 09-configmap
-   ```
+```bash
+cd 09-configmap
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 09-configmap.yaml
-   ```
+```bash
+kubectl apply -f 09-configmap.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get configmaps
-   ```
+```bash
+kubectl get configmaps
+```
+
+4. Verifica el resultado:
+```bash
+kubectl describe configmap mi-configuracion
+```
 
 ## Limpieza
 

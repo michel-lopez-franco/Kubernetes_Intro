@@ -8,20 +8,20 @@ Este ejemplo crea un Pod que monta el volumen persistente solicitado por el PVC.
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 16-pod-pvc
-   ```
+```bash
+cd 16-pod-pvc
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 15-persistent-volume-claim.yaml
+```bash
+kubectl apply -f 15-persistent-volume-claim.yaml
 kubectl apply -f 16-pod-pvc.yaml
-   ```
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get pods
-   ```
+```bash
+kubectl get pods
+```
 
 ## Limpieza
 

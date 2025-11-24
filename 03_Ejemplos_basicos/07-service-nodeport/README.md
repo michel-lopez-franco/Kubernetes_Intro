@@ -8,19 +8,19 @@ Este ejemplo crea un Service tipo NodePort para exponer la aplicación en un pue
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 07-service-nodeport
-   ```
+```bash
+cd 07-service-nodeport
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 07-service-nodeport.yaml
-   ```
+```bash
+kubectl apply -f 07-service-nodeport.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get services
-   ```
+```bash
+kubectl get services
+```
 
 ## Limpieza
 

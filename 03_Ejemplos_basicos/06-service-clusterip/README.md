@@ -8,19 +8,19 @@ Este ejemplo crea un Service tipo ClusterIP para comunicación interna entre Pod
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 06-service-clusterip
-   ```
+```bash
+cd 06-service-clusterip
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 06-service-clusterip.yaml
-   ```
+```bash
+kubectl apply -f 06-service-clusterip.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get services
-   ```
+```bash
+kubectl get services
+```
 
 ## Limpieza
 

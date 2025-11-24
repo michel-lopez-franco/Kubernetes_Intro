@@ -8,20 +8,31 @@ Este ejemplo crea un Job que ejecuta una tarea finita (cálculo de Pi) y termina
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 13-job
-   ```
+```bash
+cd 13-job
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 13-job.yaml
-   ```
+```bash
+kubectl apply -f 13-job.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get jobs
+```bash
+kubectl get jobs
 kubectl get pods
-   ```
+```
+
+4. Verifica el resultado:
+```bash
+kubectl describe job mi-job-batch
+```
+
+
+5. Verifica el resultado:
+```bash
+kubectl logs mi-job-batch-cg7tp
+```
 
 ## Limpieza
 

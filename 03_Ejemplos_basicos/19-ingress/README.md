@@ -8,19 +8,24 @@ Este ejemplo crea un recurso Ingress para gestionar el acceso externo HTTP/HTTPS
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 19-ingress
-   ```
+```bash
+cd 19-ingress
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 19-ingress.yaml
-   ```
+```bash
+kubectl apply -f 19-ingress.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get ingress
-   ```
+```bash
+kubectl get ingress
+```
+
+4. Verifica el resultado:
+```bash
+kubectl describe ingress mi-ingress
+```
 
 ## Limpieza
 

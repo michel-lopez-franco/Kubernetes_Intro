@@ -8,19 +8,19 @@ Este ejemplo crea un Namespace para aislar recursos lógicamente.
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 05-namespace
-   ```
+```bash
+cd 05-namespace
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 05-namespace.yaml
-   ```
+```bash
+kubectl apply -f 05-namespace.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get namespaces
-   ```
+```bash
+kubectl get namespaces
+```
 
 ## Limpieza
 

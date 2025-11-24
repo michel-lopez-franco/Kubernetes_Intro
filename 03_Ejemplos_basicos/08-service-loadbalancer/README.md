@@ -8,19 +8,24 @@ Este ejemplo crea un Service tipo LoadBalancer para exposición externa (típico
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 08-service-loadbalancer
-   ```
+```bash
+cd 08-service-loadbalancer
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 08-service-loadbalancer.yaml
-   ```
+```bash
+kubectl apply -f 08-service-loadbalancer.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get services
-   ```
+```bash
+kubectl get services
+```
+
+4. Verifica el resultado:
+```bash
+kubectl describe service mi-servicio-lb
+``` 
 
 ## Limpieza
 

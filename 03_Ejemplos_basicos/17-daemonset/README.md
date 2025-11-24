@@ -8,20 +8,20 @@ Este ejemplo crea un DaemonSet para asegurar que corra una copia del Pod en cada
 ## Cómo ejecutar
 
 1. Asegúrate de estar en la carpeta del ejemplo:
-   ```bash
-   cd 17-daemonset
-   ```
+```bash
+cd 17-daemonset
+```
 
 2. Aplica el manifiesto:
-   ```bash
-   kubectl apply -f 17-daemonset.yaml
-   ```
+```bash
+kubectl apply -f 17-daemonset.yaml
+```
 
 3. Verifica el resultado:
-   ```bash
-   kubectl get daemonsets
+```bash
+kubectl get daemonsets
 kubectl get pods -o wide
-   ```
+```
 
 ## Limpieza
 
